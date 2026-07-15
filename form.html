@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="form.css">
 </head>
 <body>
-    <hr>
     <h1>Login Form</h1>
     <form action="#" method="post">
         <label for="name">Name : </label>
@@ -17,17 +17,17 @@
         <input type="tel" name="phone" id="phone" placeholder="Enter Your Phone Number" required><br><br>
         <label for="DOB">Date Of Birth : </label>
         <input type="date" name="DOB" id="DOB" required><br><br>
-        <label for="Gender">Gender : </label>
-        <input type="radio" name="Gender" id="Gender">Male
-        <input type="radio" name="Gender" id="Gender">Female
-        <input type="radio" name="Gender" id="Gender">Others<br><br>
+        <label>Gender : </label>
+        <input type="radio" name="Gender" id="Gender" value="male"> <label>Male</label>
+        <input type="radio" name="Gender" id="Gender" value="female"> <label>Female</label>
+        <input type="radio" name="Gender" id="Gender" value="other"> <label>Others</label><br><br>
 
         <label for="Address">Address : </label>
         <textarea name="Address" id="Address" rows="4" cols="30" placeholder="Enter Your Address" required></textarea><br><br>
         <label for="photo">Upload Your Photo</label>
         <input type="file" required><br><br>
-        <input type="submit" value="Submit Form">
-        <input type="reset" value="Reset Form">
+        <input type="submit" value="Submit Form" class="submit">
+        <input type="reset" value="Reset Form" class="reset">
     </form>
     <hr>
 </body>
